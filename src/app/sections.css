@@ -1603,7 +1603,7 @@ h2 em {
   position: relative;
   aspect-ratio: 4 / 4.8;
   overflow: hidden;
-  border-radius: 999px 999px 32px 32px;
+  border-radius: 32px; /* same frame as the other photos */
   box-shadow: 0 40px 80px -44px rgba(74, 53, 50, 0.6);
 }
 
@@ -1614,15 +1614,6 @@ h2 em {
 
 .svc-visual:hover .svc-arch img {
   transform: scale(1.04);
-}
-
-.svc-visual::before {
-  content: "";
-  position: absolute;
-  inset: 24px -18px 14px 18px;
-  z-index: -1;
-  border: 1.5px solid rgba(162, 85, 53, 0.3);
-  border-radius: 999px 999px 32px 32px;
 }
 
 .svc-badge {
@@ -1780,7 +1771,7 @@ h2 em {
   position: relative;
   aspect-ratio: 4 / 4.8;
   overflow: hidden;
-  border-radius: 999px 999px 32px 32px;
+  border-radius: 32px; /* same frame as the other photos */
   box-shadow: 0 40px 80px -44px rgba(74, 53, 50, 0.6);
 }
 
@@ -2160,4 +2151,48 @@ h2 em {
 
 .vs-place .vs-info {
   padding: 18px 20px 16px;
+}
+
+/* Frames match each photo's own proportions so the whole image shows */
+/* Spravato and Women's Health keep the original arch frame */
+.svc-spravato .svc-arch,
+.wh-arch {
+  aspect-ratio: 4 / 4.8;
+  border-radius: 999px 999px 32px 32px;
+}
+
+.svc-spravato .svc-visual {
+  max-width: 460px;
+}
+
+.svc-spravato .svc-visual::before {
+  content: "";
+  position: absolute;
+  inset: 24px -18px 14px 18px;
+  z-index: -1;
+  border: 1.5px solid rgba(162, 85, 53, 0.3);
+  border-radius: 999px 999px 32px 32px;
+}
+
+.svc-ketamine .svc-arch {
+  aspect-ratio: 1536 / 1024;
+}
+
+.svc-ketamine .svc-visual {
+  max-width: 580px;
+}
+
+.wy-photo {
+  aspect-ratio: 1536 / 1024;
+}
+
+.ex-photo-main {
+  aspect-ratio: 1314 / 1197;
+}
+
+/* Landscape ketamine photo needs a wider column than the old arch */
+@media (min-width: 1101px) {
+  .svc-ketamine .svc-grid-flip {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  }
 }
