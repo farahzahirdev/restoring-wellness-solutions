@@ -1400,3 +1400,15 @@ blockquote {
     height: 18px;
   }
 }
+
+/* Mobile hero: slightly stronger overlay for text contrast */
+@media (max-width: 768px) {
+  .hero-overlay {
+    background: linear-gradient(
+      180deg,
+      rgba(38, 26, 24, 0.86) 0%,
+      rgba(38, 26, 24, 0.8) 45%,
+      rgba(38, 26, 24, 0.95) 100%
+    );
+  }
+}
