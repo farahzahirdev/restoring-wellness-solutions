@@ -72,16 +72,17 @@ export default function WomensHealth() {
 
         <div className="bt">
           <Reveal className="bt-tile bt-hrt">
-            <Image
-              quality={90}
-              src={IMAGES.womensHrt}
-              alt="A woman with curly hair in a cozy knit sweater, arms open wide among mossy forest trees."
-              fill
-              sizes="(max-width: 1100px) 100vw, 700px"
-              placeholder="blur"
-              className="bt-hrt-img"
-            />
-            <span className="bt-hrt-shade" aria-hidden="true" />
+            <div className="bt-hrt-media">
+              <Image
+                quality={90}
+                src={IMAGES.womensHrt}
+                alt="A woman with curly hair in a cozy knit sweater, arms open wide among mossy forest trees."
+                fill
+                sizes="(max-width: 1100px) 100vw, 720px"
+                placeholder="blur"
+                className="bt-hrt-img"
+              />
+            </div>
             <div className="bt-hrt-body">
               <p className="bt-label">Option one</p>
               <h3>{hormonal.title}</h3>
