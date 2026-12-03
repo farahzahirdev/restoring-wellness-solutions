@@ -38,7 +38,7 @@ Sections 1 to 6 follow the brief's page structure in order. Additions requested 
 - Have the client approve the SMS consent wording under the form (`src/components/QualifyForm.tsx`).
 - Women's Health copy follows the client's page `/womens-health-perimenopause-menopause-pmdd`. The provider is named as Kari McChesney, MSN, FNP-C (from the Our Team page); the client should confirm.
 - Testimonials are short quotes from the client's homepage. Confirm the patients agreed to have them used in ads.
-- Stats with outside sources (STAR*D, NIMH, VA, NIA, FDA) are cited on the page. Practice figures ($225 evaluation, 1 to 6 infusions, 2-hour Spravato visits) come from the client's site.
+- Stats with outside sources (STAR*D, NIMH, VA, NIA, FDA) are cited on the page. Practice figures ($225 evaluation, 1.5 to 2 hour ketamine appointments with a 40 minute infusion, 2-hour Spravato visits) come from the client's site.
 
 ## Develop
 

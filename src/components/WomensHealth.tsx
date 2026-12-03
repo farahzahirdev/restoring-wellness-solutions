@@ -1,6 +1,7 @@
 import Image from "next/image";
 import WomensConditions from "@/components/WomensConditions";
 import Reveal from "@/components/Reveal";
+import TherapyReferral from "@/components/TherapyReferral";
 import { CallButton, QualifyButton } from "@/components/CTAButtons";
 import { ArrowIcon, CheckIcon, LeafIcon } from "@/components/Icons";
 import {
@@ -135,6 +136,13 @@ export default function WomensHealth() {
               psychiatric team is in the same clinic if you need more support.
             </p>
           </Reveal>
+        </div>
+
+        <div className="wh-ref">
+          <TherapyReferral
+            title="Therapy referrals available."
+            text="Hormonal changes can affect your mood and well-being. If talking with a therapist would help, we can refer you."
+          />
         </div>
 
         <Reveal className="wh-foot">

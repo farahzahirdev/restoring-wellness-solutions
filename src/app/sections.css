@@ -2257,3 +2257,44 @@ h2 em {
     object-position: 50% 8%;
   }
 }
+
+/* Therapy referral note (Spravato, IV ketamine, Women's Health) */
+.ref-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-top: 24px;
+  padding: 16px 20px;
+  border: 1px solid rgba(162, 85, 53, 0.18);
+  border-radius: 18px;
+  background: linear-gradient(135deg, rgba(232, 199, 155, 0.22), rgba(255, 255, 255, 0.7));
+  color: var(--slate);
+  font-size: var(--fs-small);
+  line-height: 1.6;
+}
+
+.ref-note strong {
+  color: var(--navy);
+}
+
+.ref-note-icon {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--copper);
+  color: var(--white);
+}
+
+.wh-ref {
+  max-width: 760px;
+  margin: clamp(24px, 3vw, 36px) auto 0;
+}
+
+@media (max-width: 960px) {
+  .ref-note {
+    text-align: left;
+  }
+}

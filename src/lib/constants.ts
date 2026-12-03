@@ -136,8 +136,8 @@ export const FAQS = [
     a: "You take the nasal spray yourself in a private room while our team supervises. You stay with us for about two hours so we can monitor you. Treatment usually starts twice a week for four weeks, then weekly or every other week. You’ll need someone to drive you home.",
   },
   {
-    q: "What does an IV ketamine infusion feel like, and how many will I need?",
-    a: "You rest in a recliner in a private room while a low dose is given through an IV, and a clinician monitors you throughout. Each infusion lasts about 40 minutes, and most patients need between 1 and 6. Your provider will go over what to expect and any side effects before you start.",
+    q: "What is an IV ketamine appointment like?",
+    a: "You rest in a recliner in a private room while a low dose is given through an IV, and a clinician monitors you throughout. Plan for a 1.5 to 2 hour appointment, with the infusion itself lasting about 40 minutes. Your provider will recommend a treatment plan and go over what to expect and any side effects before you start. Referrals for ketamine-assisted psychotherapy are available if you’d like therapy alongside your infusions.",
   },
   {
     q: "Will my insurance cover treatment?",

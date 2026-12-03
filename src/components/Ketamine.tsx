@@ -2,6 +2,7 @@ import Image from "next/image";
 import Reveal from "@/components/Reveal";
 import { CallButton, QualifyButton } from "@/components/CTAButtons";
 import { CheckIcon } from "@/components/Icons";
+import TherapyReferral from "@/components/TherapyReferral";
 import { IMAGES, KETAMINE_CONDITIONS, KETAMINE_SECTION_ID } from "@/lib/constants";
 
 const CLINICAL = [
@@ -12,7 +13,7 @@ const CLINICAL = [
 
 const COMPASSIONATE = [
   "Your own private room, recliner and blankets",
-  "About 40 minutes per infusion, at your pace",
+  "A 1.5 to 2 hour appointment, with a 40 minute infusion",
   "Psychiatric follow-up, not an infusion in isolation",
 ];
 
@@ -31,10 +32,6 @@ export default function Ketamine() {
               sizes="(max-width: 960px) 160vw, 880px"
               placeholder="blur"
             />
-          </div>
-          <div className="svc-badge svc-badge-left">
-            <strong className="svc-badge-num">1 to 6</strong>
-            <span>infusions for most patients</span>
           </div>
         </Reveal>
 
@@ -90,6 +87,11 @@ export default function Ketamine() {
               </ul>
             </div>
           </Reveal>
+
+          <TherapyReferral
+            title="Ketamine-assisted psychotherapy referrals available."
+            text="Want therapy alongside your infusions? We can connect you with a therapist who offers it."
+          />
 
           <Reveal className="svc-ctas">
             <QualifyButton variant="amber" />

@@ -2,6 +2,7 @@ import Image from "next/image";
 import Reveal from "@/components/Reveal";
 import { CallButton, QualifyButton } from "@/components/CTAButtons";
 import { CheckIcon, DropIcon, ShieldIcon, UsersIcon } from "@/components/Icons";
+import TherapyReferral from "@/components/TherapyReferral";
 import { IMAGES, SPRAVATO_BENEFITS, SPRAVATO_SECTION_ID } from "@/lib/constants";
 
 const ICONS = { shield: ShieldIcon, users: UsersIcon, check: CheckIcon, drop: DropIcon } as const;
@@ -56,6 +57,11 @@ export default function Spravato() {
               <strong>Then weekly</strong> or every other week
             </p>
           </Reveal>
+
+          <TherapyReferral
+            title="Therapy referrals available."
+            text="We can refer you to a therapist to work alongside your Spravato® treatment."
+          />
 
           <Reveal className="svc-ctas">
             <QualifyButton variant="amber" />
